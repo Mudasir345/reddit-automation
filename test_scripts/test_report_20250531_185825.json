@@ -1,0 +1,30 @@
+{
+  "test_start_time": "2025-05-31T18:55:58.582023",
+  "tests": {
+    "Gmail Login Test": {
+      "status": "FAILED",
+      "message": "Failed to start browser",
+      "details": "Gmail login test encountered an error"
+    },
+    "Reddit Account Creation Test": {
+      "status": "FAILED",
+      "message": "Failed to start browser",
+      "details": "Reddit account creation test encountered an error"
+    },
+    "Warmup Activities Test": {
+      "status": "FAILED",
+      "message": "Failed to start browser",
+      "details": "Warmup activities test encountered an error"
+    },
+    "Components Validation Test": {
+      "status": "FAILED",
+      "message": "Browser setup component failed",
+      "details": "Component validation encountered an error"
+    }
+  },
+  "overall_status": "ALL FAILED",
+  "total_tests": 4,
+  "passed_tests": 0,
+  "failed_tests": 4,
+  "test_end_time": "2025-05-31T18:58:25.314637"
+}
